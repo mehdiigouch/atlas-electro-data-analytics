@@ -44,3 +44,8 @@ Provides a standardized evaluation interface for assessing the predictive perfor
 - **Dataset separation:** The evaluation dataset must remain separate from the data used to fit the model and select hyperparameters when it is intended to provide an unbiased final performance estimate.
 - **Consistent preprocessing:** When a fitted preprocessing-and-model pipeline is supplied, predictions should pass through that pipeline so that inference uses the preprocessing parameters learned during training.
 - **Reproducibility:** Metric definitions, averaging strategies, and relevant configuration must be consistent across comparable evaluation runs.
+
+
+
+
+python -m ETL_PIPELINES.test2
