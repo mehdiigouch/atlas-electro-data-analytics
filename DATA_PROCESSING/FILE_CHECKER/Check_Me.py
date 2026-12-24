@@ -6,7 +6,7 @@ from LOGGING.Logg_Config import setup_logging
 # Create a logger for this module.
 
 
- # Get the directory containing VALIDATION.PY
+ # Get the directory containing check_me.py
 CURRENT_DIR = Path(__file__).resolve().parent
 
 # Specify the existing LOGS folder

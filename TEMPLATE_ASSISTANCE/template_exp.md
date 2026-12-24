@@ -70,3 +70,12 @@ Provides a standardized evaluation interface for assessing the predictive perfor
                 setup_logging(LOG_DIR, "DEBUG")
 
                 logger = logging.getLogger(__name__)
+
+
+
+
+
+
+
+**to run a test** : 
+                 python -m pytest TESTING/Extract_Testing/test_Extract.py -v
