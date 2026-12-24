@@ -104,7 +104,7 @@ class BelowError(logging.Filter):
         return record.levelno < logging.ERROR
 
 
-def setup_logging(log_dir, console_level):
+def setup_logging(log_dir : str, console_level : str):
     """
     [DESCRIPTION] :
 

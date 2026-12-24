@@ -48,4 +48,25 @@ Provides a standardized evaluation interface for assessing the predictive perfor
 
 
 
-python -m ETL_PIPELINES.test2
+
+**to run a file .py:**
+         python -m ETL_PIPELINES.test2
+
+
+**to add log in your code , add this first :**
+
+                from pathlib import Path
+                import logging
+
+                from LOGGING.Logg_Config import setup_logging
+
+                # Get the directory containing VALIDATION.PY
+                CURRENT_DIR = Path(__file__).resolve().parent
+
+                # Specify the existing LOGS folder
+                LOG_DIR = CURRENT_DIR / "name of Logs folder"
+
+                # Configure logging
+                setup_logging(LOG_DIR, "DEBUG")
+
+                logger = logging.getLogger(__name__)

@@ -1,0 +1,3 @@
+{"time": "2026-12-24 16:28:11,211", "level": "ERROR", "logger": "DATA_PROCESSING.DATA_VALIDATION.Validation", "message": "Division failed", "exception": "Traceback (most recent call last):\n  File \"C:\\Users\\IGO\\OneDrive\\Bureau\\PORTFOLIOS\\PORTFOLIO 1\\ATLASS-ELECTRO\\DATA_PROCESSING\\DATA_VALIDATION\\Validation.py\", line 34, in <module>\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"time": "2026-12-24 16:28:11,215", "level": "INFO", "logger": "DATA_PROCESSING.DATA_VALIDATION.Validation", "message": "Données chargées : été, ça marche"}
+{"time": "2026-12-24 16:28:11,216", "level": "WARNING", "logger": "urllib3", "message": "This SHOULD appear"}
