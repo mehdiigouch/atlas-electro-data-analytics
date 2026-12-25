@@ -78,4 +78,4 @@ Provides a standardized evaluation interface for assessing the predictive perfor
 
 
 **to run a test** : 
-                 python -m pytest TESTING/Extract_Testing/test_Extract.py -v
+                 python -m pytest TESTING/Check_Me_Testing/test_check_file.py -v
