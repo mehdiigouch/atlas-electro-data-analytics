@@ -86,7 +86,12 @@ class Extract:
 
     """
 
-    def __init__(self, path: Path):
+    def __init__(
+            
+            self,
+            path: Path
+            
+            ):
         """
         [DESCRIPTION] :
 
